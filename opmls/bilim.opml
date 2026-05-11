@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>RSS Bağlantıları - Seçili Kaynaklar</title>
+  </head>
+  <body>
+    <outline text="Bilim" title="Bilim">
+      <outline type="rss" text="Arkeofili" title="Arkeofili" xmlUrl="https://arkeofili.com/feed/"/>
+      <outline type="rss" text="Beyinsizler" title="Beyinsizler" xmlUrl="https://beyinsizler.net/feed/"/>
+      <outline type="rss" text="Bilim Günlüğü" title="Bilim Günlüğü" xmlUrl="https://www.bilimgunlugu.com/feed/"/>
+      <outline type="rss" text="Bilim ve Gelecek" title="Bilim ve Gelecek" xmlUrl="https://bilimvegelecek.com.tr/index.php/feed/"/>
+      <outline type="rss" text="Bilimoloji" title="Bilimoloji" xmlUrl="https://www.bilimoloji.com/feed/"/>
+      <outline type="rss" text="Bilimup" title="Bilimup" xmlUrl="https://www.bilimup.com/rss.xml"/>
+      <outline type="rss" text="DijitalX" title="DijitalX" xmlUrl="https://www.dijitalx.com/feed/"/>
+      <outline type="rss" text="Evrim Ağacı" title="Evrim Ağacı" xmlUrl="https://evrimagaci.org/rss.xml"/>
+      <outline type="rss" text="Tarihli Bilim" title="Tarihli Bilim" xmlUrl="https://www.tarihlibilim.com/feed/"/>
+      <outline type="rss" text="Tarihten Yazılar" title="Tarihten Yazılar" xmlUrl="https://tarihtenyazilar.com/feed/"/>
+      <outline type="rss" text="Fizikist" title="Fizikist" xmlUrl="https://www.fizikist.com/feed"/>
+      <outline type="rss" text="Gerçek Bilim" title="Gerçek Bilim" xmlUrl="https://www.gercekbilim.com/feed/"/>
+      <outline type="rss" text="Gelecek Bilimde" title="Gelecek Bilimde" xmlUrl="https://gelecekbilimde.net/feed/"/>
+      <outline type="rss" text="Herkese Bilim Teknoloji" title="Herkese Bilim Teknoloji" xmlUrl="https://www.herkesebilimteknoloji.com/feed"/>
+      <outline type="rss" text="Independent Bilim" title="Independent Bilim" xmlUrl="https://www.indyturk.com/taxonomy/term/48791/%2A/feed"/>
+      <outline type="rss" text="Kozmik Anafor" title="Kozmik Anafor" xmlUrl="https://www.kozmikanafor.com/feed/"/>
+      <outline type="rss" text="Matematiksel" title="Matematiksel" xmlUrl="https://www.matematiksel.org/feed"/>
+      <outline type="rss" text="Megabayt Bilim" title="Megabayt Bilim" xmlUrl="https://www.megabayt.com/rss/categorynews/bilim"/>
+      <outline type="rss" text="Moletik" title="Moletik" xmlUrl="https://moletik.com/feed/"/>
+      <outline type="rss" text="Popular Science" title="Popular Science" xmlUrl="https://popsci.com.tr/feed/"/>
+      <outline type="rss" text="Sarkaç" title="Sarkaç" xmlUrl="https://sarkac.org/feed/"/>
+      <outline type="rss" text="Sinirbilim" title="Sinirbilim" xmlUrl="https://sinirbilim.org/feed/"/>
+    </outline>
+  </body>
+</opml>

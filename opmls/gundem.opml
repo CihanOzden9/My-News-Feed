@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>RSS Bağlantıları - Seçili Kaynaklar</title>
+  </head>
+  <body>
+    <outline text="Gündem" title="Gündem">
+      <outline type="rss" text="10Haber" title="10Haber" xmlUrl="https://10haber.net/feed/"/>
+      <outline type="rss" text="ABC Haber" title="ABC Haber" xmlUrl="https://abcgazetesi.com.tr/rss"/>
+      <outline type="rss" text="A Haber" title="A Haber" xmlUrl="https://www.ahaber.com.tr/rss/gundem.xml"/>
+      <outline type="rss" text="Açık Gazete" title="Açık Gazete" xmlUrl="https://www.acikgazete.com/feed/"/>
+      <outline type="rss" text="Akşam" title="Akşam" xmlUrl="https://www.aksam.com.tr/rss/rss.asp"/>
+      <outline type="rss" text="Al Ain Türkçe" title="Al Ain Türkçe" xmlUrl="https://tr.al-ain.com/feed"/>
+      <outline type="rss" text="Anadolu Ajansı" title="Anadolu Ajansı" xmlUrl="https://www.aa.com.tr/tr/rss/default?cat=guncel"/>
+      <outline type="rss" text="Agos" title="Agos" xmlUrl="https://www.agos.com.tr/rss"/>
+      <outline type="rss" text="Ajans Kamu" title="Ajans Kamu" xmlUrl="https://www.ajanskamu.net/service/rss.php"/>
+      <outline type="rss" text="Artı Gerçek" title="Artı Gerçek" xmlUrl="https://artigercek.com/service/rss.php"/>
+      <outline type="rss" text="Aydınlık" title="Aydınlık" xmlUrl="https://www.aydinlik.com.tr/feed"/>
+      <outline type="rss" text="Aykırı" title="Aykırı" xmlUrl="https://www.aykiri.com.tr/rss.xml"/>
+      <outline type="rss" text="Ayandon" title="Ayandon" xmlUrl="https://www.ayandon.com.tr/rss.xml"/>
+      <outline type="rss" text="BBC Türkçe" title="BBC Türkçe" xmlUrl="https://feeds.bbci.co.uk/turkce/rss.xml"/>
+      <outline type="rss" text="Bengütürk" title="Bengütürk" xmlUrl="https://www.benguturk.com/rss"/>
+      <outline type="rss" text="Beyaz Gazete" title="Beyaz Gazete" xmlUrl="https://beyazgazete.com/rss/guncel.xml"/>
+      <outline type="rss" text="BHA" title="BHA" xmlUrl="https://bha.net.tr/rss"/>
+      <outline type="rss" text="Bianet" title="Bianet" xmlUrl="https://bianet.org/biamag.rss"/>
+      <outline type="rss" text="Bir Gazete" title="Bir Gazete" xmlUrl="https://www.birgazete.com/feed"/>
+      <outline type="rss" text="BirGün" title="BirGün" xmlUrl="https://www.birgun.net/rss/home"/>
+      <outline type="rss" text="CNN Türk" title="CNN Türk" xmlUrl="https://www.cnnturk.com/feed/rss/all/news"/>
+      <outline type="rss" text="Cumhuriyet" title="Cumhuriyet" xmlUrl="https://www.cumhuriyet.com.tr/rss/son_dakika.xml"/>
+      <outline type="rss" text="CGTN Türk" title="CGTN Türk" xmlUrl="https://www.cgtnturk.com/rss"/>
+      <outline type="rss" text="Demokrat Haber" title="Demokrat Haber" xmlUrl="https://www.demokrathaber.org/rss"/>
+      <outline type="rss" text="Diken" title="Diken" xmlUrl="https://www.diken.com.tr/feed/"/>
+      <outline type="rss" text="Diriliş Postası" title="Diriliş Postası" xmlUrl="https://www.dirilispostasi.com/rss"/>
+      <outline type="rss" text="Diyanet Haber" title="Diyanet Haber" xmlUrl="https://www.diyanethaber.com.tr/rss"/>
+      <outline type="rss" text="Dijital Gaste" title="Dijital Gaste" xmlUrl="https://www.dijitalgaste.com/rss"/>
+      <outline type="rss" text="dikGAZETE" title="dikGAZETE" xmlUrl="https://www.dikgazete.com/xml/rss.xml"/>
+      <outline type="rss" text="Doğru Haber" title="Doğru Haber" xmlUrl="https://dogruhaber.com.tr/rss"/>
+      <outline type="rss" text="Dokuz8 Haber" title="Dokuz8 Haber" xmlUrl="https://www.dokuz8haber.net/rss"/>
+      <outline type="rss" text="Dünya" title="Dünya" xmlUrl="https://www.dunya.com/rss?dunya"/>
+      <outline type="rss" text="DW Haber" title="DW Haber" xmlUrl="https://rss.dw.com/rdf/rss-tur-all"/>
+      <outline type="rss" text="En Politik" title="En Politik" xmlUrl="https://www.enpolitik.com/rss.xml"/>
+      <outline type="rss" text="Elips Haber" title="Elips Haber" xmlUrl="https://www.elipshaber.com/rss"/>
+      <outline type="rss" text="Ekonomim" title="Ekonomim" xmlUrl="https://www.ekonomim.com/export/rss"/>
+      <outline type="rss" text="Ekol TV" title="Ekol TV" xmlUrl="https://www.ekoltv.com.tr/service/rss.php"/>
+      <outline type="rss" text="En Son Haber" title="En Son Haber" xmlUrl="https://www.ensonhaber.com/rss/ensonhaber.xml"/>
+      <outline type="rss" text="Evrensel" title="Evrensel" xmlUrl="https://www.evrensel.net/rss/haber.xml"/>
+      <outline type="rss" text="F5 Haber" title="F5 Haber" xmlUrl="https://www.f5haber.com/export/rss"/>
+      <outline type="rss" text="Fayn" title="Fayn" xmlUrl="https://www.fayn.press/rss/"/>
+      <outline type="rss" text="Gazete Duvar" title="Gazete Duvar" xmlUrl="https://www.gazeteduvar.com.tr/export/rss"/>
+      <outline type="rss" text="Gazete Emek" title="Gazete Emek" xmlUrl="https://www.gazeteemek.net/rss"/>
+      <outline type="rss" text="Gazete.net" title="Gazete.net" xmlUrl="https://gazete.net/rss"/>
+      <outline type="rss" text="Gazete Pencere" title="Gazete Pencere" xmlUrl="https://www.gazetepencere.com/service/rss.php"/>
+      <outline type="rss" text="Gazete Zebra" title="Gazete Zebra" xmlUrl="https://www.gazetezebra.com.tr/rss"/>
+      <outline type="rss" text="Gerçek Gündem" title="Gerçek Gündem" xmlUrl="https://www.gercekgundem.com/rss"/>
+      <outline type="rss" text="Google News" title="Google News" xmlUrl="https://news.google.com/rss?hl=tr&amp;gl=TR&amp;ceid=TR:tr"/>
+      <outline type="rss" text="GZT" title="GZT" xmlUrl="https://www.gzt.com/rss"/>
+      <outline type="rss" text="Haber 3" title="Haber 3" xmlUrl="https://www.haber3.com/rss"/>
+      <outline type="rss" text="Haber 7" title="Haber 7" xmlUrl="https://i12.haber7.net/sondakika/newsstand/latest.xml"/>
+      <outline type="rss" text="Haber" title="Haber" xmlUrl="https://www.haber.com/rss"/>
+      <outline type="rss" text="Haberler" title="Haberler" xmlUrl="https://rss.haberler.com/RssNew.aspx"/>
+      <outline type="rss" text="Haber Global" title="Haber Global" xmlUrl="https://haberglobal.com.tr/rss"/>
+      <outline type="rss" text="Habertürk" title="Habertürk" xmlUrl="https://www.haberturk.com/rss"/>
+      <outline type="rss" text="Haberet" title="Haberet" xmlUrl="https://www.haberet.com/export/rss"/>
+      <outline type="rss" text="Halk TV" title="Halk TV" xmlUrl="https://halktv.com.tr/service/rss.php"/>
+      <outline type="rss" text="Haberport" title="Haberport" xmlUrl="https://www.haberport.com/rss/latest-posts"/>
+      <outline type="rss" text="Haberiniz" title="Haberiniz" xmlUrl="https://haberiniz.com.tr/feed/"/>
+      <outline type="rss" text="Hukuki Haber" title="Hukuki Haber" xmlUrl="https://www.hukukihaber.net/rss"/>
+      <outline type="rss" text="Hürriyet" title="Hürriyet" xmlUrl="https://www.hurriyet.com.tr/rss/anasayfa"/>
+      <outline type="rss" text="İfade Özgürlüğü Derneği" title="İfade Özgürlüğü Derneği" xmlUrl="https://ifade.org.tr/engelliweb/feed/"/>
+      <outline type="rss" text="İklim Haber" title="İklim Haber" xmlUrl="https://www.iklimhaber.org/feed/"/>
+      <outline type="rss" text="Independent Türkçe" title="Independent Türkçe" xmlUrl="https://www.indyturk.com/rss.xml"/>
+      <outline type="rss" text="IRNA Türkçe" title="IRNA Türkçe" xmlUrl="https://tr.irna.ir/rss"/>
+      <outline type="rss" text="İnternet Haber" title="İnternet Haber" xmlUrl="https://www.internethaber.com/rss"/>
+      <outline type="rss" text="İstiklal" title="İstiklal" xmlUrl="https://www.istiklal.com.tr/service/rss.php"/>
+      <outline type="rss" text="İşin Detayı" title="İşin Detayı" xmlUrl="https://www.isindetayi.com/rss/gundem"/>
+      <outline type="rss" text="İşçi Haber" title="İşçi Haber" xmlUrl="https://www.iscihaber.net/rss/news"/>
+      <outline type="rss" text="İlke TV" title="İlke TV" xmlUrl="https://ilketv.com.tr/feed/"/>
+      <outline type="rss" text="Journo" title="Journo" xmlUrl="https://journo.com.tr/feed"/>
+      <outline type="rss" text="Kagi" title="Kagi" xmlUrl="https://news.kagi.com/world_tr.xml"/>
+      <outline type="rss" text="Karar" title="Karar" xmlUrl="https://www.karar.com/service/rss.php"/>
+      <outline type="rss" text="Kamudan Haber" title="Kamudan Haber" xmlUrl="https://www.kamudanhaber.net/rss"/>
+      <outline type="rss" text="Kısa Dalga" title="Kısa Dalga" xmlUrl="https://kisadalga.net/service/rss.php"/>
+      <outline type="rss" text="Korkusuz" title="Korkusuz" xmlUrl="https://www.korkusuz.com.tr/feeds/rss"/>
+      <outline type="rss" text="KRT TV" title="KRT TV" xmlUrl="https://www.krttv.com.tr/rss"/>
+      <outline type="rss" text="Lotus News" title="Lotus News" xmlUrl="https://www.lotusnews.com.tr/rss"/>
+      <outline type="rss" text="Medya Gazete" title="Medya Gazete" xmlUrl="https://www.medyagazete.com/rss/genel-0"/>
+      <outline type="rss" text="Medya Tilkisi" title="Medya Tilkisi" xmlUrl="https://www.medyatilkisi.com.tr/rss"/>
+      <outline type="rss" text="Megabayt Gündem" title="Megabayt Gündem" xmlUrl="https://www.megabayt.com/rss/categorynews/gundem"/>
+      <outline type="rss" text="Milli Gazete" title="Milli Gazete" xmlUrl="https://www.milligazete.com.tr/rss"/>
+      <outline type="rss" text="Mynet" title="Mynet" xmlUrl="https://www.mynet.com/haber/rss/sondakika"/>
+      <outline type="rss" text="Muhalif" title="Muhalif" xmlUrl="https://www.muhalif.com.tr/rss/genel-0"/>
+      <outline type="rss" text="NewsLab Turkey" title="NewsLab Turkey" xmlUrl="https://www.newslabturkey.org/feed/"/>
+      <outline type="rss" text="NTV" title="NTV" xmlUrl="https://www.ntv.com.tr/gundem.rss"/>
+      <outline type="rss" text="OdaTV" title="OdaTV" xmlUrl="https://www.odatv.com/rss.xml"/>
+      <outline type="rss" text="Perspektif" title="Perspektif" xmlUrl="https://www.perspektif.online/feed/"/>
+      <outline type="rss" text="Polemik Haber" title="Polemik Haber" xmlUrl="https://www.polemikhaber.com/rss"/>
+      <outline type="rss" text="Radikal" title="Radikal" xmlUrl="https://www.radikal.com.tr/feed/"/>
+      <outline type="rss" text="Sabah" title="Sabah" xmlUrl="https://www.sabah.com.tr/rss/gundem.xml"/>
+      <outline type="rss" text="Serbestiyet" title="Serbestiyet" xmlUrl="https://serbestiyet.com/feed/"/>
+      <outline type="rss" text="Sözcü" title="Sözcü" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-sozcu"/>
+      <outline type="rss" text="Sözcü Astroloji" title="Sözcü Astroloji" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-astroloji"/>
+      <outline type="rss" text="Sözcü Bilim ve Teknoloji" title="Sözcü Bilim ve Teknoloji" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-bilim-teknoloji"/>
+      <outline type="rss" text="Sözcü Eğitim" title="Sözcü Eğitim" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-egitim"/>
+      <outline type="rss" text="Sözcü Gündem" title="Sözcü Gündem" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-gundem"/>
+      <outline type="rss" text="Sözcü Günün İçinden" title="Sözcü Günün İçinden" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-gunun-icinden"/>
+      <outline type="rss" text="Sözcü Hayat" title="Sözcü Hayat" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-hayat"/>
+      <outline type="rss" text="Sözcü İlan" title="Sözcü İlan" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-ilan"/>
+      <outline type="rss" text="Sözcü Kültür Sanat" title="Sözcü Kültür Sanat" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-kultur-sanat"/>
+      <outline type="rss" text="Sözcü Magazin" title="Sözcü Magazin" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-magazin"/>
+      <outline type="rss" text="Sözcü Otomotiv" title="Sözcü Otomotiv" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-otomotiv"/>
+      <outline type="rss" text="Sözcü Resmi İlanlar" title="Sözcü Resmi İlanlar" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-resmi-ilanlar"/>
+      <outline type="rss" text="Sözcü Sağlık" title="Sözcü Sağlık" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-saglik"/>
+      <outline type="rss" text="Sözcü Son Dakika" title="Sözcü Son Dakika" xmlUrl="https://www.sozcu.com.tr/feeds-son-dakika"/>
+      <outline type="rss" text="Sözcü Yazarlar" title="Sözcü Yazarlar" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-yazar"/>
+      <outline type="rss" text="Sözcü Yaşam" title="Sözcü Yaşam" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-yasam"/>
+      <outline type="rss" text="Son Mühür" title="Son Mühür" xmlUrl="https://www.sonmuhur.com/rss"/>
+      <outline type="rss" text="soL Haber" title="soL Haber" xmlUrl="https://haber.sol.org.tr/rss.xml"/>
+      <outline type="rss" text="Sputnik" title="Sputnik" xmlUrl="https://anlatilaninotesi.com.tr/export/rss2/archive/index.xml"/>
+      <outline type="rss" text="Star" title="Star" xmlUrl="https://www.star.com.tr/rss/rss.asp"/>
+      <outline type="rss" text="Teyit" title="Teyit" xmlUrl="https://teyit.org/feed?lang=tr"/>
+      <outline type="rss" text="Tele1" title="Tele1" xmlUrl="https://www.tele1.com.tr/rss"/>
+      <outline type="rss" text="Tele2" title="Tele2" xmlUrl="https://www.tele2haber.com/rss"/>
+      <outline type="rss" text="Timeturk" title="Timeturk" xmlUrl="https://www.timeturk.com/rss/"/>
+      <outline type="rss" text="Türkiye Gazetesi" title="Türkiye Gazetesi" xmlUrl="https://www.turkiyegazetesi.com.tr/feed"/>
+      <outline type="rss" text="Türkgün" title="Türkgün" xmlUrl="https://www.turkgun.com/rss/news"/>
+      <outline type="rss" text="TürkInform" title="TürkInform" xmlUrl="https://turkinform.com.tr/rss"/>
+      <outline type="rss" text="TRT Haber" title="TRT Haber" xmlUrl="https://www.trthaber.com/sondakika.rss"/>
+      <outline type="rss" text="TGRT Haber" title="TGRT Haber" xmlUrl="https://www.tgrthaber.com/rss/manset"/>
+      <outline type="rss" text="Ulusal Kanal" title="Ulusal Kanal" xmlUrl="https://www.ulusal.com.tr/rss"/>
+      <outline type="rss" text="Ulusal Post" title="Ulusal Post" xmlUrl="https://www.ulusalpost.com/service/rss.php"/>
+      <outline type="rss" text="Uyan32" title="Uyan32" xmlUrl="https://www.uyan32.com/rss"/>
+      <outline type="rss" text="Veryansın TV" title="Veryansın TV" xmlUrl="https://www.veryansintv.com/feed"/>
+      <outline type="rss" text="Yeni Akit" title="Yeni Akit" xmlUrl="https://www.yeniakit.com.tr/rss/haber/gundem"/>
+      <outline type="rss" text="Yeni Asır Gazetesi" title="Yeni Asır Gazetesi" xmlUrl="https://www.yeniasir.com.tr/rss/anasayfa.xml"/>
+      <outline type="rss" text="Yeniçağ Gazetesi" title="Yeniçağ Gazetesi" xmlUrl="https://www.yenicaggazetesi.com.tr/service/rss.php"/>
+      <outline type="rss" text="Yeni Şafak" title="Yeni Şafak" xmlUrl="https://www.yenisafak.com/rss?xml=gundem"/>
+      <outline type="rss" text="Yeni Yaşam Gazetesi" title="Yeni Yaşam Gazetesi" xmlUrl="https://yeniyasamgazetesi9.com/feed/"/>
+      <outline type="rss" text="Yaşadıkça" title="Yaşadıkça" xmlUrl="https://yasadikca.com/feed/"/>
+      <outline type="rss" text="Yeşil Gazete" title="Yeşil Gazete" xmlUrl="https://yesilgazete.org/feed/"/>
+      <outline type="rss" text="Yurt Gazetesi" title="Yurt Gazetesi" xmlUrl="https://www.yurtgazetesi.com.tr/service/rss.php"/>
+      <outline type="rss" text="Yurtsever" title="Yurtsever" xmlUrl="https://yurtsever.org.tr/feed"/>
+    </outline>
+  </body>
+</opml>

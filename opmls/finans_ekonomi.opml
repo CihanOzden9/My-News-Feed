@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>RSS Bağlantıları - Seçili Kaynaklar</title>
+  </head>
+  <body>
+    <outline text="Ekonomi ve Finans" title="Ekonomi ve Finans">
+      <outline type="rss" text="Bloomberg HT" title="Bloomberg HT" xmlUrl="https://www.bloomberght.com/rss"/>
+      <outline type="rss" text="Bigpara" title="Bigpara" xmlUrl="https://bigpara.hurriyet.com.tr/rss/"/>
+      <outline type="rss" text="CNBC-e" title="CNBC-e" xmlUrl="https://www.cnbce.com/rss"/>
+      <outline type="rss" text="Döviz" title="Döviz" xmlUrl="https://www.doviz.com/news/rss"/>
+      <outline type="rss" text="Ekonomi Gazetesi" title="Ekonomi Gazetesi" xmlUrl="https://www.ekonomigazetesi.com/rss.xml"/>
+      <outline type="rss" text="Forbes Türkiye" title="Forbes Türkiye" xmlUrl="https://www.forbes.com.tr/rss"/>
+      <outline type="rss" text="Foreks" title="Foreks" xmlUrl="https://www.foreks.com/rss/"/>
+      <outline type="rss" text="Investing Genel" title="Investing Genel" xmlUrl="https://tr.investing.com/rss/market_overview.rss"/>
+      <outline type="rss" text="Investing Kripto" title="Investing Kripto" xmlUrl="https://tr.investing.com/rss/302.rss"/>
+      <outline type="rss" text="Investing Döviz" title="Investing Döviz" xmlUrl="https://tr.investing.com/rss/forex.rss"/>
+      <outline type="rss" text="Investing Hisse Senedi" title="Investing Hisse Senedi" xmlUrl="https://tr.investing.com/rss/stock.rss"/>
+      <outline type="rss" text="Investing Emtia" title="Investing Emtia" xmlUrl="https://tr.investing.com/rss/commodities.rss"/>
+      <outline type="rss" text="Investing Tahvil" title="Investing Tahvil" xmlUrl="https://tr.investing.com/rss/bonds.rss"/>
+      <outline type="rss" text="Investing Haberler" title="Investing Haberler" xmlUrl="https://tr.investing.com/rss/news.rss"/>
+      <outline type="rss" text="Megabayt Ekonomi" title="Megabayt Ekonomi" xmlUrl="https://www.megabayt.com/rss/categorynews/ekonomi"/>
+      <outline type="rss" text="Megabayt Kripto Para" title="Megabayt Kripto Para" xmlUrl="https://www.megabayt.com/rss/categorynews/kripto-para"/>
+      <outline type="rss" text="Sözcü Borsa" title="Sözcü Borsa" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-borsa"/>
+      <outline type="rss" text="Sözcü Ekonomi" title="Sözcü Ekonomi" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-ekonomi"/>
+      <outline type="rss" text="Sözcü Emlak" title="Sözcü Emlak" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-emlak"/>
+      <outline type="rss" text="Sözcü Emtia" title="Sözcü Emtia" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-emtia"/>
+      <outline type="rss" text="Sözcü Finans" title="Sözcü Finans" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-finans"/>
+      <outline type="rss" text="Sözcü Kripto" title="Sözcü Kripto" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-kripto"/>
+    </outline>
+  </body>
+</opml>

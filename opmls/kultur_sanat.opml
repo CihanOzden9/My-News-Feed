@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>RSS Bağlantıları - Seçili Kaynaklar</title>
+  </head>
+  <body>
+    <outline text="Kültür ve Sanat" title="Kültür ve Sanat">
+      <outline type="rss" text="10layn" title="10layn" xmlUrl="https://10layn.com/feed/"/>
+      <outline type="rss" text="Artdog" title="Artdog" xmlUrl="https://artdogistanbul.com/feed/"/>
+      <outline type="rss" text="Artkolik" title="Artkolik" xmlUrl="https://www.artkolik.net/feed"/>
+      <outline type="rss" text="Argonotlar" title="Argonotlar" xmlUrl="https://argonotlar.com/feed/"/>
+      <outline type="rss" text="Arkitera" title="Arkitera" xmlUrl="https://www.arkitera.com/feed/"/>
+      <outline type="rss" text="Bant Mag" title="Bant Mag" xmlUrl="https://bantmag.com/feed/"/>
+      <outline type="rss" text="Cafrande" title="Cafrande" xmlUrl="https://www.cafrande.org/feed/"/>
+      <outline type="rss" text="Çekiçle Felsefe" title="Çekiçle Felsefe" xmlUrl="https://cekiclefelsefe.com/feed/"/>
+      <outline type="rss" text="Edebi Bülten" title="Edebi Bülten" xmlUrl="https://edebibulten.com/feed/"/>
+      <outline type="rss" text="Edebiyat Burada" title="Edebiyat Burada" xmlUrl="https://edebiyatburada.com/feed/"/>
+      <outline type="rss" text="Edebiyat Haber" title="Edebiyat Haber" xmlUrl="https://www.edebiyathaber.net/feed/"/>
+      <outline type="rss" text="Fikir Turu" title="Fikir Turu" xmlUrl="https://fikirturu.com/feed/"/>
+      <outline type="rss" text="Kilikya Dergisi" title="Kilikya Dergisi" xmlUrl="https://dergipark.org.tr/tr/pub/kilikya/rss/lastissue/tr"/>
+      <outline type="rss" text="Kitap Haber" title="Kitap Haber" xmlUrl="https://www.kitaphaber.com.tr/feed"/>
+      <outline type="rss" text="Kitaplar" title="Kitaplar" xmlUrl="https://www.kitaplar.org/konular/-/index.rss"/>
+      <outline type="rss" text="Görünüm Dergisi" title="Görünüm Dergisi" xmlUrl="https://dergipark.org.tr/tr/pub/gorunum/rss/lastissue/tr"/>
+      <outline type="rss" text="Gazete Sanat" title="Gazete Sanat" xmlUrl="https://www.gazetesanat.com/feed"/>
+      <outline type="rss" text="Hafta" title="Hafta" xmlUrl="https://www.hafta.com.tr/rss.xml"/>
+      <outline type="rss" text="İşin Detayı Kültür Sanat" title="İşin Detayı Kültür Sanat" xmlUrl="https://www.isindetayi.com/rss/kultur-sanat"/>
+      <outline type="rss" text="Manifold" title="Manifold" xmlUrl="https://manifold.press/rss"/>
+      <outline type="rss" text="Mesail" title="Mesail" xmlUrl="https://www.mesail.org/feed/"/>
+      <outline type="rss" text="Megabayt Kültür Sanat" title="Megabayt Kültür Sanat" xmlUrl="https://www.megabayt.com/rss/categorynews/kultur-sanat"/>
+      <outline type="rss" text="Mitoloji" title="Mitoloji" xmlUrl="https://mitoloji.org.tr/feed/"/>
+      <outline type="rss" text="Mürekkep Haber" title="Mürekkep Haber" xmlUrl="https://www.murekkephaber.com/rss.xml"/>
+      <outline type="rss" text="Nouvart" title="Nouvart" xmlUrl="https://www.nouvart.net/feed/"/>
+      <outline type="rss" text="Öncül" title="Öncül" xmlUrl="https://onculanalitikfelsefe.com/feed/"/>
+      <outline type="rss" text="Play Tuşu" title="Play Tuşu" xmlUrl="https://playtusu.com/feed/"/>
+      <outline type="rss" text="Rotka" title="Rotka" xmlUrl="https://www.rotka.org/feed/"/>
+      <outline type="rss" text="Sosyal Bilimler" title="Sosyal Bilimler" xmlUrl="https://www.sosyalbilimler.org/feed/"/>
+      <outline type="rss" text="Terrabayt" title="Terrabayt" xmlUrl="https://terrabayt.com/feed"/>
+      <outline type="rss" text="Vesaire" title="Vesaire" xmlUrl="https://vesaire.press/feed/"/>
+      <outline type="rss" text="Yedikıta" title="Yedikıta" xmlUrl="https://yedikita.com.tr/feed/"/>
+    </outline>
+  </body>
+</opml>

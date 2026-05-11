@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>RSS Bağlantıları - Seçili Kaynaklar</title>
+  </head>
+  <body>
+    <outline text="İş Dünyası" title="İş Dünyası">
+      <outline type="rss" text="İşin Detayı" title="İşin Detayı" xmlUrl="https://www.isindetayi.com/rss"/>
+      <outline type="rss" text="İşin Detayı Borsa" title="İşin Detayı Borsa" xmlUrl="https://www.isindetayi.com/rss/borsa"/>
+      <outline type="rss" text="İşin Detayı Ekonomi" title="İşin Detayı Ekonomi" xmlUrl="https://www.isindetayi.com/rss/ekonomi"/>
+      <outline type="rss" text="İşin Detayı Finans" title="İşin Detayı Finans" xmlUrl="https://www.isindetayi.com/rss/finans"/>
+      <outline type="rss" text="İşin Detayı Gayrimenkul" title="İşin Detayı Gayrimenkul" xmlUrl="https://www.isindetayi.com/rss/gayrimenkul"/>
+      <outline type="rss" text="İşin Detayı İş Dünyası" title="İşin Detayı İş Dünyası" xmlUrl="https://www.isindetayi.com/rss/is-dunyasi"/>
+      <outline type="rss" text="İşin Detayı Lojistik" title="İşin Detayı Lojistik" xmlUrl="https://www.isindetayi.com/rss/lojistik"/>
+      <outline type="rss" text="İşin Detayı Şirket Haberleri" title="İşin Detayı Şirket Haberleri" xmlUrl="https://www.isindetayi.com/rss/sirket-haberleri"/>
+      <outline type="rss" text="Megabayt Şirket Haberleri" title="Megabayt Şirket Haberleri" xmlUrl="https://www.megabayt.com/rss/categorynews/sirket-haberleri"/>
+      <outline type="rss" text="Midas" title="Midas" xmlUrl="https://www.getmidas.com/feed/"/>
+    </outline>
+  </body>
+</opml>

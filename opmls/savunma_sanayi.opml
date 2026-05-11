@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>RSS Bağlantıları - Seçili Kaynaklar</title>
+  </head>
+  <body>
+    <outline text="Savunma ve Sanayi" title="Savunma ve Sanayi">
+      <outline type="rss" text="C4 Defence" title="C4 Defence" xmlUrl="https://www.c4defence.com/tr/feed/"/>
+      <outline type="rss" text="DefenceTurk" title="DefenceTurk" xmlUrl="https://www.defenceturk.net/feed"/>
+      <outline type="rss" text="Mavi Savunma" title="Mavi Savunma" xmlUrl="https://mavisavunma.com/feed/"/>
+      <outline type="rss" text="Sanayi Gazetesi" title="Sanayi Gazetesi" xmlUrl="https://sanayigazetesi.com.tr/kategori/savunma-haberleri/feed/"/>
+      <outline type="rss" text="Savunma Sanayi Gazetesi" title="Savunma Sanayi Gazetesi" xmlUrl="https://savunmasanayigazetesi.com.tr/feed/"/>
+      <outline type="rss" text="SavunmaSanayiST" title="SavunmaSanayiST" xmlUrl="https://www.savunmasanayist.com/feed/"/>
+      <outline type="rss" text="SavunmaTR" title="SavunmaTR" xmlUrl="https://www.savunmatr.com/feed/"/>
+    </outline>
+  </body>
+</opml>

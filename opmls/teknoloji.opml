@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>RSS Bağlantıları - Seçili Kaynaklar</title>
+  </head>
+  <body>
+    <outline text="Teknoloji" title="Teknoloji">
+      <outline type="rss" text="Beetekno" title="Beetekno" xmlUrl="https://www.beetekno.com/feed/posts"/>
+      <outline type="rss" text="Campaign Türkiye" title="Campaign Türkiye" xmlUrl="https://www.campaigntr.com/feed/"/>
+      <outline type="rss" text="CHIP Online" title="CHIP Online" xmlUrl="https://www.chip.com.tr/rss"/>
+      <outline type="rss" text="ÇözümPark" title="ÇözümPark" xmlUrl="https://www.cozumpark.com/feed/"/>
+      <outline type="rss" text="Dijitaliyidir" title="Dijitaliyidir" xmlUrl="https://dijitaliyidir.com/feed/"/>
+      <outline type="rss" text="Digital Report" title="Digital Report" xmlUrl="https://digitalreport.com.tr/feed/"/>
+      <outline type="rss" text="Donanım Haber" title="Donanım Haber" xmlUrl="https://www.donanimhaber.com/rss/tum/"/>
+      <outline type="rss" text="Donanım Günlüğü" title="Donanım Günlüğü" xmlUrl="https://donanimgunlugu.com/feed"/>
+      <outline type="rss" text="FounderN" title="FounderN" xmlUrl="https://foundern.com/feed/"/>
+      <outline type="rss" text="Geç Bunları" title="Geç Bunları" xmlUrl="https://gecbunlari.com/feed/"/>
+      <outline type="rss" text="Hardware Plus" title="Hardware Plus" xmlUrl="https://hwp.com.tr/feed"/>
+      <outline type="rss" text="Investing Teknoloji" title="Investing Teknoloji" xmlUrl="https://tr.investing.com/rss/news_288.rss"/>
+      <outline type="rss" text="İndir" title="İndir" xmlUrl="https://www.indir.com/haber/feed/"/>
+      <outline type="rss" text="LOG" title="LOG" xmlUrl="https://www.log.com.tr/feed/"/>
+      <outline type="rss" text="Megabayt" title="Megabayt" xmlUrl="https://www.megabayt.com/rss/news"/>
+      <outline type="rss" text="Megabayt Bilgisayar" title="Megabayt Bilgisayar" xmlUrl="https://www.megabayt.com/rss/categorynews/bilgisayar"/>
+      <outline type="rss" text="Megabayt Bilim ve Teknoloji" title="Megabayt Bilim ve Teknoloji" xmlUrl="https://www.megabayt.com/rss/categorynews/bilim-ve-teknoloji"/>
+      <outline type="rss" text="Megabayt Donanım" title="Megabayt Donanım" xmlUrl="https://www.megabayt.com/rss/categorynews/donanim"/>
+      <outline type="rss" text="Megabayt Nasıl Yapılır?" title="Megabayt Nasıl Yapılır?" xmlUrl="https://www.megabayt.com/rss/categorynews/nasil-yapilir"/>
+      <outline type="rss" text="Megabayt Siber Güvenlik" title="Megabayt Siber Güvenlik" xmlUrl="https://www.megabayt.com/rss/categorynews/siber-guvenlik"/>
+      <outline type="rss" text="Megabayt Sosyal Medya" title="Megabayt Sosyal Medya" xmlUrl="https://www.megabayt.com/rss/categorynews/sosyal-medya"/>
+      <outline type="rss" text="Megabayt Teknoloji" title="Megabayt Teknoloji" xmlUrl="https://www.megabayt.com/rss/categorynews/teknoloji"/>
+      <outline type="rss" text="Megabayt Yazılım" title="Megabayt Yazılım" xmlUrl="https://www.megabayt.com/rss/categorynews/yazilim"/>
+      <outline type="rss" text="PC Hocası" title="PC Hocası" xmlUrl="https://pchocasi.com.tr/feed"/>
+      <outline type="rss" text="ShiftDelete" title="ShiftDelete" xmlUrl="https://shiftdelete.net/feed"/>
+      <outline type="rss" text="Sihirli Elma" title="Sihirli Elma" xmlUrl="https://www.sihirlielma.com/feed/"/>
+      <outline type="rss" text="Sordum" title="Sordum" xmlUrl="https://www.sordum.net/feed/"/>
+      <outline type="rss" text="Swipeline" title="Swipeline" xmlUrl="https://swipeline.co/feed/"/>
+      <outline type="rss" text="Tech Dergi" title="Tech Dergi" xmlUrl="https://www.techdergi.net/feed/"/>
+      <outline type="rss" text="Techolay" title="Techolay" xmlUrl="https://techolay.net/feed/"/>
+      <outline type="rss" text="Technopat" title="Technopat" xmlUrl="https://www.technopat.net/feed/"/>
+      <outline type="rss" text="TechTurco" title="TechTurco" xmlUrl="https://www.techturco.com/rss"/>
+      <outline type="rss" text="Teknoblog" title="Teknoblog" xmlUrl="https://www.teknoblog.com/feed/"/>
+      <outline type="rss" text="TeknoBurada" title="TeknoBurada" xmlUrl="https://www.teknoburada.net/feed/"/>
+      <outline type="rss" text="Teknodiot" title="Teknodiot" xmlUrl="https://teknodiot.com/feed/"/>
+      <outline type="rss" text="Teknolojioku" title="Teknolojioku" xmlUrl="https://www.teknolojioku.com/export/rss"/>
+      <outline type="rss" text="Teloji" title="Teloji" xmlUrl="https://teloji.com/feed/"/>
+      <outline type="rss" text="Tam İndir" title="Tam İndir" xmlUrl="https://feeds.feedburner.com/tamindir/stream"/>
+      <outline type="rss" text="Upcorn" title="Upcorn" xmlUrl="https://upcorn.co/feed/"/>
+      <outline type="rss" text="VoiceTekno" title="VoiceTekno" xmlUrl="https://voicetekno.com/feed/"/>
+      <outline type="rss" text="Webmasto" title="Webmasto" xmlUrl="https://webmasto.com/feed"/>
+      <outline type="rss" text="Webrazzi" title="Webrazzi" xmlUrl="https://webrazzi.com/feed"/>
+      <outline type="rss" text="Webtekno" title="Webtekno" xmlUrl="https://www.webtekno.com/rss.xml"/>
+    </outline>
+  </body>
+</opml>

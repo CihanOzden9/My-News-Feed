@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>RSS Bağlantıları - Seçili Kaynaklar</title>
+  </head>
+  <body>
+    <outline text="Eğlence" title="Eğlence">
+      <outline type="rss" text="22 Dakika" title="22 Dakika" xmlUrl="https://22dakika.org/feed/"/>
+      <outline type="rss" text="Atarita" title="Atarita" xmlUrl="https://www.atarita.com/feed/"/>
+      <outline type="rss" text="Altyazı" title="Altyazı" xmlUrl="https://altyazi.net/feed/"/>
+      <outline type="rss" text="Bağımsız Sinema" title="Bağımsız Sinema" xmlUrl="https://www.bagimsizsinema.com/feed"/>
+      <outline type="rss" text="Beyaz Perde" title="Beyaz Perde" xmlUrl="https://www.beyazperde.com/rss/haberler.xml"/>
+      <outline type="rss" text="Bigumigu" title="Bigumigu" xmlUrl="https://bigumigu.com/feed/"/>
+      <outline type="rss" text="Bilimkurgu Kulübü" title="Bilimkurgu Kulübü" xmlUrl="https://www.bilimkurgukulubu.com/feed/"/>
+      <outline type="rss" text="Ekşi Şeyler" title="Ekşi Şeyler" xmlUrl="https://news.google.com/rss/search?q=site:eksiseyler.com+when:7d&amp;hl=tr&amp;gl=TR&amp;ceid=TR:tr"/>
+      <outline type="rss" text="Fantastik Canavarlar" title="Fantastik Canavarlar" xmlUrl="https://fantastikcanavarlar.com/feed/"/>
+      <outline type="rss" text="FRPNET" title="FRPNET" xmlUrl="https://frpnet.net/feed"/>
+      <outline type="rss" text="Geekyapar" title="Geekyapar" xmlUrl="https://geekyapar.com/feed/"/>
+      <outline type="rss" text="IGN Türkiye" title="IGN Türkiye" xmlUrl="https://tr.ign.com/feed.xml"/>
+      <outline type="rss" text="Kayıp Rıhtım" title="Kayıp Rıhtım" xmlUrl="https://kayiprihtim.com/feed/"/>
+      <outline type="rss" text="Keşif Asya" title="Keşif Asya" xmlUrl="https://kesifasya.com/feed/"/>
+      <outline type="rss" text="ListeList" title="ListeList" xmlUrl="https://listelist.com/feed/"/>
+      <outline type="rss" text="Marjinal Sinema" title="Marjinal Sinema" xmlUrl="https://marjinalsinema.com/feed/"/>
+      <outline type="rss" text="Merlin'in Kazanı" title="Merlin'in Kazanı" xmlUrl="https://www.merlininkazani.com/feed/"/>
+      <outline type="rss" text="Megabayt Dijital Platformlar" title="Megabayt Dijital Platformlar" xmlUrl="https://www.megabayt.com/rss/categorynews/dijital-platformlar"/>
+      <outline type="rss" text="Megabayt Dizi-sinema" title="Megabayt Dizi-sinema" xmlUrl="https://www.megabayt.com/rss/categorynews/dizi-sinema"/>
+      <outline type="rss" text="Megabayt Oyun" title="Megabayt Oyun" xmlUrl="https://www.megabayt.com/rss/categorynews/oyun"/>
+      <outline type="rss" text="Megabayt Sinema" title="Megabayt Sinema" xmlUrl="https://www.megabayt.com/rss/categorynews/sinema"/>
+      <outline type="rss" text="Megabayt Televizyon" title="Megabayt Televizyon" xmlUrl="https://www.megabayt.com/rss/categorynews/televizyon"/>
+      <outline type="rss" text="Megabayt Youtube" title="Megabayt Youtube" xmlUrl="https://www.megabayt.com/rss/categorynews/youtube"/>
+      <outline type="rss" text="Mister Noob" title="Mister Noob" xmlUrl="https://www.misternoob.com/feed/"/>
+      <outline type="rss" text="Mobidictum" title="Mobidictum" xmlUrl="https://mobidictum.com/tr/feed/"/>
+      <outline type="rss" text="Onedio" title="Onedio" xmlUrl="https://onedio.com/Publisher/publisher-daily.rss"/>
+      <outline type="rss" text="Öteki Sinema" title="Öteki Sinema" xmlUrl="https://www.otekisinema.com/feed/"/>
+      <outline type="rss" text="Sofos" title="Sofos" xmlUrl="https://blog.sofos.com.tr/feed/"/>
+      <outline type="rss" text="Sinetopya" title="Sinetopya" xmlUrl="https://sinetopya.com/rss/"/>
+      <outline type="rss" text="The Geyik" title="The Geyik" xmlUrl="https://www.thegeyik.com/feed/"/>
+      <outline type="rss" text="Turkmmo" title="Turkmmo" xmlUrl="https://www.turkmmo.com/feed"/>
+      <outline type="rss" text="Turuncu Levye" title="Turuncu Levye" xmlUrl="https://www.turunculevye.com/feed/"/>
+    </outline>
+  </body>
+</opml>

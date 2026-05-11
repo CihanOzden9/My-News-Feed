@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>RSS Bağlantıları - Seçili Kaynaklar</title>
+  </head>
+  <body>
+    <outline text="Yaşam" title="Yaşam">
+      <outline type="rss" text="Anne Kaz" title="Anne Kaz" xmlUrl="https://www.annekaz.com/feed"/>
+      <outline type="rss" text="Elle Türkiye" title="Elle Türkiye" xmlUrl="https://www.elle.com.tr/rss"/>
+      <outline type="rss" text="Elele" title="Elele" xmlUrl="https://www.elele.com.tr/export/rss"/>
+      <outline type="rss" text="İşin Detayı Gastronomi" title="İşin Detayı Gastronomi" xmlUrl="https://www.isindetayi.com/rss/gastronomi"/>
+      <outline type="rss" text="Gardırop Magazin" title="Gardırop Magazin" xmlUrl="https://www.gardiropmagazin.com/feed/"/>
+      <outline type="rss" text="Güzellik Yayında" title="Güzellik Yayında" xmlUrl="https://guzellikyayinda.com/feed/"/>
+      <outline type="rss" text="İşin Detayı Moda" title="İşin Detayı Moda" xmlUrl="https://www.isindetayi.com/rss/moda"/>
+      <outline type="rss" text="İşin Detayı Sağlık" title="İşin Detayı Sağlık" xmlUrl="https://www.isindetayi.com/rss/saglik"/>
+      <outline type="rss" text="İşin Detayı Turizm" title="İşin Detayı Turizm" xmlUrl="https://www.isindetayi.com/rss/turizm"/>
+      <outline type="rss" text="İşin Detayı Yaşam" title="İşin Detayı Yaşam" xmlUrl="https://www.isindetayi.com/rss/yasam"/>
+      <outline type="rss" text="Istanbul Life" title="Istanbul Life" xmlUrl="https://istanbullife.com.tr/feed/"/>
+      <outline type="rss" text="Live To Bloom" title="Live To Bloom" xmlUrl="https://livetobloom.com/feed/"/>
+      <outline type="rss" text="Martı Dergisi" title="Martı Dergisi" xmlUrl="https://www.martidergisi.com/feed/"/>
+      <outline type="rss" text="Marie Claire" title="Marie Claire" xmlUrl="https://www.marieclaire.com.tr/feed/"/>
+      <outline type="rss" text="Megabayt Aksesuar" title="Megabayt Aksesuar" xmlUrl="https://www.megabayt.com/rss/categorynews/aksesuar"/>
+      <outline type="rss" text="Megabayt Eğitim" title="Megabayt Eğitim" xmlUrl="https://www.megabayt.com/rss/categorynews/egitim"/>
+      <outline type="rss" text="Megabayt İnceleme" title="Megabayt İnceleme" xmlUrl="https://www.megabayt.com/rss/categorynews/inceleme"/>
+      <outline type="rss" text="Megabayt Magazin" title="Megabayt Magazin" xmlUrl="https://www.megabayt.com/rss/categorynews/magazin"/>
+      <outline type="rss" text="Megabayt Otomobil" title="Megabayt Otomobil" xmlUrl="https://www.megabayt.com/rss/categorynews/otomobil"/>
+      <outline type="rss" text="Megabayt Popüler Haberler" title="Megabayt Popüler Haberler" xmlUrl="https://www.megabayt.com/rss/categorynews/populer-haberler"/>
+      <outline type="rss" text="Megabayt Sağlık" title="Megabayt Sağlık" xmlUrl="https://www.megabayt.com/rss/categorynews/saglik"/>
+      <outline type="rss" text="Megabayt Yaşam" title="Megabayt Yaşam" xmlUrl="https://www.megabayt.com/rss/categorynews/yasam"/>
+      <outline type="rss" text="Medium Türkçe Yayın" title="Medium Türkçe Yayın" xmlUrl="https://medium.com/feed/t%C3%BCrkiye"/>
+      <outline type="rss" text="Medium Türkiye Yayını" title="Medium Türkiye Yayını" xmlUrl="https://mediumturkiye.com/feed"/>
+      <outline type="rss" text="Uplifers" title="Uplifers" xmlUrl="https://www.uplifers.com/feed/"/>
+      <outline type="rss" text="PlumeMag" title="PlumeMag" xmlUrl="https://www.plumemag.com/feed/"/>
+      <outline type="rss" text="Trendus" title="Trendus" xmlUrl="https://www.trendus.com/feed"/>
+    </outline>
+  </body>
+</opml>

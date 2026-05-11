@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>RSS Bağlantıları - Seçili Kaynaklar</title>
+  </head>
+  <body>
+    <outline text="Spor" title="Spor">
+      <outline type="rss" text="A Spor" title="A Spor" xmlUrl="https://www.aspor.com.tr/rss/anasayfa.xml"/>
+      <outline type="rss" text="AjansSpor" title="AjansSpor" xmlUrl="https://ajansspor.com/rss"/>
+      <outline type="rss" text="Basket Dergisi" title="Basket Dergisi" xmlUrl="https://basketdergisi.com/feed"/>
+      <outline type="rss" text="Duhuliye" title="Duhuliye" xmlUrl="https://www.duhuliye.com/rss"/>
+      <outline type="rss" text="Fotomaç" title="Fotomaç" xmlUrl="https://www.fotomac.com.tr/rss/anasayfa.xml"/>
+      <outline type="rss" text="Fotomaç Son 24 Saat" title="Fotomaç Son 24 Saat" xmlUrl="https://www.fotomac.com.tr/rss/son24saat.xml"/>
+      <outline type="rss" text="Fotomaç Süper Lig" title="Fotomaç Süper Lig" xmlUrl="https://www.fotomac.com.tr/rss/SuperLig.xml"/>
+      <outline type="rss" text="Fotomaç Beşiktaş" title="Fotomaç Beşiktaş" xmlUrl="https://www.fotomac.com.tr/rss/Besiktas.xml"/>
+      <outline type="rss" text="Fotomaç Fenerbahçe" title="Fotomaç Fenerbahçe" xmlUrl="https://www.fotomac.com.tr/rss/Fenerbahce.xml"/>
+      <outline type="rss" text="Fotomaç Galatasaray" title="Fotomaç Galatasaray" xmlUrl="https://www.fotomac.com.tr/rss/Galatasaray.xml"/>
+      <outline type="rss" text="Fotomaç Trabzonspor" title="Fotomaç Trabzonspor" xmlUrl="https://www.fotomac.com.tr/rss/Trabzonspor.xml"/>
+      <outline type="rss" text="Fotomaç Bursaspor" title="Fotomaç Bursaspor" xmlUrl="https://www.fotomac.com.tr/rss/Bursaspor.xml"/>
+      <outline type="rss" text="Fotomaç Basketbol" title="Fotomaç Basketbol" xmlUrl="https://www.fotomac.com.tr/rss/Basketbol.xml"/>
+      <outline type="rss" text="Fotospor" title="Fotospor" xmlUrl="https://www.fotospor.com/feed/rss_sondakika.xml"/>
+      <outline type="rss" text="Futboo" title="Futboo" xmlUrl="https://www.futboo.com/rss.xml"/>
+      <outline type="rss" text="Megabayt Spor" title="Megabayt Spor" xmlUrl="https://www.megabayt.com/rss/categorynews/spor"/>
+      <outline type="rss" text="Kontraspor" title="Kontraspor" xmlUrl="https://kontraspor.com/rss"/>
+      <outline type="rss" text="NTV Spor Anasayfa" title="NTV Spor Anasayfa" xmlUrl="https://www.ntvspor.net/rss/anasayfa"/>
+      <outline type="rss" text="NTV Spor Basketbol" title="NTV Spor Basketbol" xmlUrl="https://www.ntvspor.net/rss/kategori/basketbol"/>
+      <outline type="rss" text="NTV Spor Diğer Sporlar" title="NTV Spor Diğer Sporlar" xmlUrl="https://www.ntvspor.net/rss/kategori/diger-sporlar"/>
+      <outline type="rss" text="NTV Spor Dünyadan Futbol" title="NTV Spor Dünyadan Futbol" xmlUrl="https://www.ntvspor.net/rss/kategori/dunyadan-futbol"/>
+      <outline type="rss" text="NTV Spor Futbol" title="NTV Spor Futbol" xmlUrl="https://www.ntvspor.net/rss/kategori/futbol"/>
+      <outline type="rss" text="NTV Spor Motor Sporları" title="NTV Spor Motor Sporları" xmlUrl="https://www.ntvspor.net/rss/kategori/motor-sporlari"/>
+      <outline type="rss" text="NTV Spor Olimpiyat" title="NTV Spor Olimpiyat" xmlUrl="https://www.ntvspor.net/rss/kategori/olimpiyat"/>
+      <outline type="rss" text="NTV Spor Tenis" title="NTV Spor Tenis" xmlUrl="https://www.ntvspor.net/rss/kategori/tenis"/>
+      <outline type="rss" text="NTV Spor Voleybol" title="NTV Spor Voleybol" xmlUrl="https://www.ntvspor.net/rss/kategori/voleybol"/>
+      <outline type="rss" text="Orta Çizgi" title="Orta Çizgi" xmlUrl="https://ortacizgi.com/feed"/>
+      <outline type="rss" text="Sabah Spor" title="Sabah Spor" xmlUrl="https://www.sabah.com.tr/rss/spor.xml"/>
+      <outline type="rss" text="Sözcü 2024 Paris Olimpiyatları" title="Sözcü 2024 Paris Olimpiyatları" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-2024-paris-olimpiyatlari"/>
+      <outline type="rss" text="Sözcü Basketbol" title="Sözcü Basketbol" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-basketbol"/>
+      <outline type="rss" text="Sözcü Diğer Sporlar" title="Sözcü Diğer Sporlar" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-diger-sporlar"/>
+      <outline type="rss" text="Sözcü Dünyadan Futbol" title="Sözcü Dünyadan Futbol" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-dunyadan-spor"/>
+      <outline type="rss" text="Sözcü Futbol" title="Sözcü Futbol" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-futbol"/>
+      <outline type="rss" text="Sözcü Spor" title="Sözcü Spor" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-spor"/>
+      <outline type="rss" text="Sözcü Voleybol" title="Sözcü Voleybol" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-voleybol"/>
+      <outline type="rss" text="Türkiyede ve Dünyada Golf" title="Türkiyede ve Dünyada Golf" xmlUrl="https://www.turkiyedevedunyadagolf.com.tr/feed/"/>
+    </outline>
+  </body>
+</opml>
